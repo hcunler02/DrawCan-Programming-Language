@@ -1,0 +1,24 @@
+PENUP;
+LT 90;       
+FD 150;      
+RT 90;       
+dc daire_sayisi = 0;
+while (daire_sayisi < 5) {
+    PENDOWN;     
+    if (daire_sayisi == 0) { COLOR "MAVI"; }
+    if (daire_sayisi == 1) { COLOR "SARI"; }
+    if (daire_sayisi == 2) { COLOR "SIYAH"; }
+    if (daire_sayisi == 3) { COLOR "YESIL"; }
+    if (daire_sayisi == 4) { COLOR "KIRMIZI"; }
+    dc aci = 0;
+    while (aci < 36) {
+        FD 6;
+        RT 10;
+        aci = aci + 1;
+    }
+    PENUP;
+    RT 90;
+    FD 60;   
+    LT 90;   
+    daire_sayisi = daire_sayisi + 1;
+}

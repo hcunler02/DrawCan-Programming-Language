@@ -1,0 +1,12 @@
+function  eskenarUcgen(kenarUzunlugu){
+    dc i=0;
+    COLOR "SARI";
+    while(i<3){
+        FD kenarUzunlugu;
+        WAIT 100;
+        RT 120;
+        WAIT 100;
+        i=i+1;
+    }
+}
+  eskenarUcgen(150);

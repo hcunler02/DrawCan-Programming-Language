@@ -1,0 +1,23 @@
+function yaprakCiz() {
+    dc i = 0;
+    while (i < 2) {
+        FD 100;
+        RT 60;
+        FD 100;
+        RT 120;
+        WAIT 50;
+        i = i + 1;
+    }
+}
+dc donus = 0;
+COLOR "YESIL";
+while (donus < 12) {
+    
+    if (donus == 3) { COLOR "SARI"; }
+    if (donus == 6) { COLOR "MAVI"; }
+    if (donus == 9) { COLOR "KIRMIZI"; }
+    
+    yaprakCiz();
+    RT 30; 
+    donus = donus + 1;
+}
